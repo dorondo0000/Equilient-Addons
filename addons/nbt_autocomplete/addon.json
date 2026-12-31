@@ -1,0 +1,14 @@
+{
+  "api": 1,
+  "id": "nbt_autocomplete",
+  "name": {"en": "NBT Autocomplete", "ko": "NBT 자동완성"},
+  "description": {"en": "Suggests NBT tags, values of item components and text components while you type a command in the chat.", "ko": "채팅창에서 명령어를 적을 때 NBT 태그, 아이템 구성요소의 값, 글 구성요소를 제안합니다."},
+  "version": "1.0",
+  "author": "Damian Mazur (mt1006), dorondo0000",
+  "settings": [
+    {"type": "toggle", "id": "hints", "name": {"en": "Explain the suggestions", "ko": "제안에 설명 달기"}, "help": {"en": "Point at a suggestion to see what kind of value it takes.", "ko": "제안에 마우스를 올리면 어떤 값을 적는 자리인지 보여 줍니다."}, "default": true},
+    {"type": "toggle", "id": "others", "name": {"en": "Useless suggestions at the end", "ko": "쓸모없는 제안도 맨 뒤에"}, "help": {"en": "Tags that do nothing here, such as food values on a sword.", "ko": "검에 붙이는 음식 값처럼 여기서는 효과가 없는 태그입니다."}, "default": true},
+    {"type": "toggle", "id": "short", "name": {"en": "1b and 0b for yes and no", "ko": "true, false 대신 1b, 0b"}, "default": false},
+    {"type": "toggle", "id": "quotes", "name": {"en": "Always quote strings", "ko": "글자는 늘 따옴표로 묶기"}, "default": false}
+  ]
+}

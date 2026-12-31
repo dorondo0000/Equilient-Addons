@@ -1,0 +1,12 @@
+{
+  "api": 1,
+  "id": "rebrand",
+  "name": {"en": "Rebrand", "ko": "리브랜드"},
+  "description": {"en": "Changes the client name that servers see.", "ko": "서버에 보이는 클라이언트 이름을 바꿉니다."},
+  "version": "1.0",
+  "author": "dorondo0000",
+  "settings": [
+    {"type": "choice", "id": "kind", "name": {"en": "Name", "ko": "이름"}, "options": [{"en": "Usual", "ko": "원래대로"}, "vanilla", "fabric", {"en": "Your own", "ko": "직접 적기"}], "default": 1, "help": {"en": "Counts from the next connection.", "ko": "다음에 접속할 때부터 적용됩니다."}},
+    {"type": "text", "id": "own", "name": {"en": "Your own name", "ko": "직접 적은 이름"}, "max": 64, "default": ""}
+  ]
+}

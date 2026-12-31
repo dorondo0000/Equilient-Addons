@@ -1,0 +1,19 @@
+{
+  "api": 1,
+  "id": "session_alerts",
+  "name": {"en": "Session Sounds and Alerts", "ko": "탭 소리와 알림"},
+  "description": {"en": "Hear the sessions behind the screen and get told when someone writes to you there.", "ko": "뒤에 있는 탭의 소리를 듣고, 거기서 나를 부르면 알려 줍니다."},
+  "version": "1.0",
+  "author": "dorondo0000",
+  "keys": [{"id": "go", "name": {"en": "Go to the last alert", "ko": "마지막으로 알린 탭으로 가기"}}],
+  "settings": [
+    {"type": "toggle", "id": "hear", "name": {"en": "Hear every session", "ko": "모든 탭의 소리 듣기"}, "default": false, "help": {"en": "For single servers, click the session in the bar with the right mouse button.", "ko": "서버마다 따로 정하려면 위쪽 막대의 탭을 우클릭하세요."}},
+    {"type": "slider", "id": "volume", "name": {"en": "Volume behind the screen", "ko": "뒤에 있는 탭의 소리 크기"}, "min": 5, "max": 100, "step": 5, "default": 50, "unit": "%"},
+    {"type": "header", "name": {"en": "Alerts", "ko": "알림"}},
+    {"type": "toggle", "id": "mine", "name": {"en": "My name and whispers", "ko": "내 이름과 귓말"}, "default": true},
+    {"type": "text", "id": "words", "name": {"en": "Other words", "ko": "다른 말"}, "max": 300, "default": "", "help": {"en": "Separate them with commas.", "ko": "여러 개면 쉼표로 나눕니다."}},
+    {"type": "toggle", "id": "state", "name": {"en": "Joined and lost connections", "ko": "접속 완료와 연결 끊김"}, "default": true},
+    {"type": "toggle", "id": "ding", "name": {"en": "With a sound", "ko": "소리도 내기"}, "default": true},
+    {"type": "toggle", "id": "flash", "name": {"en": "Flash in the taskbar", "ko": "작업 표시줄에서 깜빡이기"}, "default": true, "help": {"en": "While you are in another window. Also for chat in the session in front.", "ko": "다른 창을 보고 있을 때 깜빡입니다. 보고 있던 탭의 채팅에도 깜빡입니다."}}
+  ]
+}

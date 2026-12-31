@@ -1,0 +1,13 @@
+{
+  "api": 1,
+  "id": "saved_hotbars",
+  "name": {"en": "Endless Saved Hotbars", "ko": "끝없는 저장된 단축 바"},
+  "description": {"en": "A chest without an end for items and whole hotbars. It takes copies, your items stay where they are.", "ko": "아이템과 단축 바를 끝없이 저장해 두는 상자입니다. 베껴서 저장하므로 가진 아이템은 그대로입니다."},
+  "version": "1.0",
+  "author": "dorondo0000",
+  "keys": [{"id": "open", "name": {"en": "Open the saved hotbars", "ko": "저장된 단축 바 열기"}}],
+  "settings": [
+    {"type": "toggle", "id": "button", "name": {"en": "Button in the inventory", "ko": "가방 화면에 단추 두기"}, "default": true},
+    {"type": "toggle", "id": "hints", "name": {"en": "Explain the keys in tooltips", "ko": "아이템 설명에 조작 방법 표시"}, "default": true}
+  ]
+}

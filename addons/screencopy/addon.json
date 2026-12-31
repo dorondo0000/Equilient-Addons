@@ -1,0 +1,17 @@
+{
+  "api": 1,
+  "id": "screencopy",
+  "name": {"en": "Screencopy", "ko": "스크린카피"},
+  "description": {"en": "The screenshot key copies the picture and can send it to a Discord channel.", "ko": "스크린샷 키로 사진을 클립보드에 복사하고 디스코드 채널로도 보냅니다."},
+  "version": "1.0",
+  "author": "dorondo0000",
+  "web": ["discord.com", "discordapp.com", "canary.discord.com", "ptb.discord.com"],
+  "settings": [
+    {"type": "toggle", "id": "copy", "name": {"en": "Copy to the clipboard", "ko": "클립보드에 복사"}, "default": true},
+    {"type": "toggle", "id": "keep", "name": {"en": "Save a file too", "ko": "파일로도 저장"}, "default": false, "help": {"en": "Pictures for Discord are always saved. Without a copy or Discord the file is saved as usual.", "ko": "디스코드로 보내는 사진은 늘 파일로도 남습니다. 복사와 디스코드를 모두 끄면 원래대로 저장됩니다."}},
+    {"type": "toggle", "id": "messages", "name": {"en": "Show how it went", "ko": "결과를 채팅에 표시"}, "default": true, "help": {"en": "Failures are always shown.", "ko": "실패는 늘 알려 줍니다."}},
+    {"type": "header", "name": "Discord"},
+    {"type": "toggle", "id": "discord", "name": {"en": "Send to Discord", "ko": "디스코드로 보내기"}, "default": false},
+    {"type": "text", "id": "webhook", "name": {"en": "Webhook address", "ko": "웹훅 주소"}, "secret": true, "max": 500, "help": {"en": "From the channel's settings: Integrations, Webhooks. Whoever has this address can write in the channel.", "ko": "채널 편집의 연동, 웹후크에서 복사합니다. 이 주소가 있으면 누구나 그 채널에 글을 쓸 수 있으니 남에게 보여 주지 마세요."}}
+  ]
+}

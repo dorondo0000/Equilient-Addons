@@ -1,0 +1,14 @@
+{
+  "api": 1,
+  "id": "ask_before_transfer",
+  "name": {"en": "Ask before a Transfer", "ko": "서버 이동 전에 묻기"},
+  "description": {"en": "Asks before a server sends you to another one and can wait there for a free place.", "ko": "서버가 다른 서버로 보내려고 하면 먼저 묻고, 자리가 날 때까지 기다렸다가 옮길 수도 있습니다."},
+  "version": "1.0",
+  "author": "dorondo0000",
+  "settings": [
+    {"type": "toggle", "id": "auto", "name": {"en": "Go when there is room", "ko": "자리가 나면 자동으로 이동"}, "default": false, "help": {"en": "Asks the other server how full it is and goes by itself. Can be changed for each transfer.", "ko": "옮겨 갈 서버의 인원을 계속 확인하다가 저절로 옮깁니다. 이동할 때마다 화면에서도 바꿀 수 있습니다."}},
+    {"type": "slider", "id": "most", "name": {"en": "Players there at most", "ko": "그 서버의 인원이 이 수 이하일 때"}, "min": 0, "max": 500, "step": 5, "default": 0, "help": {"en": "0 goes as soon as the server is not full.", "ko": "0이면 빈자리가 하나라도 있을 때 옮깁니다."}},
+    {"type": "slider", "id": "calm", "name": {"en": "For at least", "ko": "그 상태가 이만큼 이어지면"}, "min": 0, "max": 10, "step": 1, "default": 2, "unit": {"en": " s", "ko": "초"}},
+    {"type": "toggle", "id": "quiet", "name": {"en": "Automatic moves without telling", "ko": "자동 이동은 넘어온 것을 알리지 않기"}, "default": false, "help": {"en": "The other server sees an ordinary connection. Servers that expect a transfer may refuse it.", "ko": "주소를 직접 적어 들어간 것처럼 연결합니다. 넘겨받은 사람만 받는 서버는 거절할 수 있습니다."}}
+  ]
+}

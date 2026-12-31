@@ -1,0 +1,18 @@
+{
+  "api": 1,
+  "id": "dc_new_posts",
+  "name": {"en": "DCinside New Posts", "ko": "디시 새 글"},
+  "description": {"en": "Shows new posts of a DCinside gallery in chat.", "ko": "디시인사이드 갤러리에 새 글이 올라오면 채팅에 알려 줍니다."},
+  "version": "1.0",
+  "author": "dorondo0000",
+  "web": ["gall.dcinside.com", "gallog.dcinside.com"],
+  "settings": [
+    {"type": "text", "id": "gallery", "name": {"en": "Gallery", "ko": "갤러리"}, "max": 200, "default": "", "help": {"en": "The address of the gallery or its ID.", "ko": "갤러리 주소를 그대로 붙여 넣거나 ID만 적습니다."}},
+    {"type": "slider", "id": "every", "name": {"en": "Look every", "ko": "확인 간격"}, "min": 5, "max": 120, "step": 5, "default": 15, "unit": {"en": " s", "ko": "초"}},
+    {"type": "choice", "id": "place", "name": {"en": "Show in", "ko": "알리는 곳"}, "options": [{"en": "Chat", "ko": "채팅"}, {"en": "Above the hotbar", "ko": "단축 바 위"}, {"en": "The corner", "ko": "화면 구석"}], "default": 1},
+    {"type": "toggle", "id": "ding", "name": {"en": "With a sound", "ko": "소리도 내기"}, "default": true},
+    {"type": "toggle", "id": "ip", "name": {"en": "Show the IP of guests", "ko": "유동 IP 표시"}, "default": true},
+    {"type": "toggle", "id": "uid", "name": {"en": "Show the ID of accounts", "ko": "고정닉 ID 표시"}, "default": false},
+    {"type": "slider", "id": "few", "name": {"en": "Accounts with fewer posts in red", "ko": "글과 댓글이 이보다 적은 계정은 빨갛게"}, "min": 0, "max": 500, "step": 10, "default": 0, "help": {"en": "Looks at the public page of each writer. 0 switches it off.", "ko": "글쓴이의 갤로그에 공개된 수를 봅니다. 0이면 쓰지 않습니다."}}
+  ]
+}
