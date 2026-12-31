@@ -1,0 +1,22 @@
+{
+  "api": 1,
+  "id": "night_vision",
+  "name": {
+    "en": "Night Vision",
+    "ko": "야간 투시"
+  },
+  "description": {
+    "en": "See in the dark with one key. Your brightness setting stays as it is.",
+    "ko": "키 하나로 어두운 곳을 밝게 봅니다. 밝기 설정은 그대로 둡니다."
+  },
+  "version": "1.0",
+  "author": "dorondo0000",
+  "keys": [
+    {"id": "toggle", "name": {"en": "Night vision", "ko": "야간 투시 켜기/끄기"}, "default": "h"}
+  ],
+  "settings": [
+    {"type": "slider", "id": "strength", "name": {"en": "Brightness", "ko": "밝기"}, "min": 10, "max": 100, "step": 5, "unit": "%", "default": 100},
+    {"type": "toggle", "id": "message", "name": {"en": "Message", "ko": "알림"}, "default": true, "help": {"en": "Writes above the hotbar when it is switched.", "ko": "켜고 끌 때 단축 바 위에 알려 줍니다."}},
+    {"type": "toggle", "id": "remember", "name": {"en": "Remember", "ko": "기억하기"}, "default": true, "help": {"en": "Keeps it on for the next start.", "ko": "켜 둔 채로 끄면 다음에도 켜져 있습니다."}}
+  ]
+}

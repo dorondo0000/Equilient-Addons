@@ -1,0 +1,18 @@
+{
+  "api": 1,
+  "id": "language_switch",
+  "name": {
+    "en": "Language Switch",
+    "ko": "언어 바꾸기"
+  },
+  "description": {
+    "en": "Changes the language of the game with a key, among the ones you pick.",
+    "ko": "골라 둔 언어들을 키 하나로 바꿉니다."
+  },
+  "version": "1.0",
+  "author": "dorondo0000",
+  "keys": [
+    {"id": "next", "name": {"en": "Next language", "ko": "다음 언어로 바꾸기"}},
+    {"id": "pick", "name": {"en": "Choose languages", "ko": "바꿔 가며 쓸 언어 고르기"}}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "api": 1,
+  "id": "key_search",
+  "name": {"en": "Key Search", "ko": "키 검색"},
+  "description": {"en": "Search, filter and sort the list of key binds, or see all of it on a keyboard.", "ko": "키 설정 목록을 검색하고 거르고 정렬합니다. 키보드 그림으로 볼 수도 있습니다."},
+  "version": "1.0",
+  "author": "dorondo0000",
+  "settings": [
+    {"type": "toggle", "id": "search", "name": {"en": "Search and sort", "ko": "검색과 정렬"}, "default": true, "help": {"en": "Puts a search field, a filter and an order above the list of key binds.", "ko": "키 설정 목록 위에 검색 칸, 거르기, 순서를 놓습니다."}},
+    {"type": "choice", "id": "search_in", "name": {"en": "Search in", "ko": "검색할 곳"}, "options": [{"en": "Name", "ko": "이름"}, {"en": "Name and key", "ko": "이름과 키"}, {"en": "Name, key and category", "ko": "이름, 키, 분류"}], "default": 3},
+    {"type": "toggle", "id": "remember", "name": {"en": "Remember filter and order", "ko": "거르기와 순서 기억"}, "default": false},
+    {"type": "toggle", "id": "board", "name": {"en": "Keyboard picture", "ko": "키보드 그림"}, "default": true, "help": {"en": "Adds a button that shows the key binds on a keyboard. Click a key there to list what it does.", "ko": "키 설정을 키보드 그림으로 보는 버튼을 놓습니다. 그림의 키를 누르면 그 키의 기능만 목록에 나옵니다."}},
+    {"type": "toggle", "id": "confirm_reset", "name": {"en": "Ask before resetting all keys", "ko": "모두 초기화하기 전에 묻기"}, "default": true, "help": {"en": "The button that resets every key has to be clicked twice.", "ko": "키를 모두 초기화하는 버튼은 두 번 눌러야 동작합니다."}}
+  ]
+}

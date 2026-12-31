@@ -1,0 +1,14 @@
+{
+  "api": 1,
+  "id": "server_lens",
+  "name": {
+    "en": "Server Lens",
+    "ko": "서버렌즈"
+  },
+  "description": {
+    "en": "Shows addresses in the server list, and the server you are typing in Direct Connection.",
+    "ko": "서버 목록에 주소를 보여 주고, 직접 연결에 적고 있는 주소의 서버를 미리 보여 줍니다."
+  },
+  "version": "1.0",
+  "author": "dorondo0000"
+}

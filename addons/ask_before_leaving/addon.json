@@ -1,0 +1,14 @@
+{
+  "api": 1,
+  "id": "ask_before_leaving",
+  "name": {
+    "en": "Ask before Leaving",
+    "ko": "나가기 전에 묻기"
+  },
+  "description": {
+    "en": "Asks once before the Disconnect button leaves the server.",
+    "ko": "연결 끊기를 누르면 정말 나갈지 한 번 묻습니다."
+  },
+  "version": "1.0",
+  "author": "dorondo0000"
+}

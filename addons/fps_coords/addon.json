@@ -1,0 +1,30 @@
+{
+  "api": 1,
+  "id": "fps_coords",
+  "name": {
+    "en": "FPS and Coordinates",
+    "ko": "FPS와 좌표"
+  },
+  "description": {
+    "en": "Frame rate, lows and position in a corner of the screen.",
+    "ko": "화면 구석에 FPS와 하위 1%, 좌표를 보여 줍니다."
+  },
+  "version": "1.0",
+  "author": "dorondo0000",
+  "keys": [
+    {"id": "toggle", "name": {"en": "Show or hide FPS and coordinates", "ko": "FPS와 좌표 보이기/숨기기"}}
+  ],
+  "settings": [
+    {"type": "toggle", "id": "fps", "name": {"en": "FPS", "ko": "FPS"}, "default": true},
+    {"type": "toggle", "id": "lows", "name": {"en": "Average and lows", "ko": "평균과 하위 1%"}, "default": true, "help": {"en": "Average, 1% low and 0.1% low of the last five seconds.", "ko": "최근 5초의 평균, 하위 1%, 하위 0.1%입니다."}},
+    {"type": "toggle", "id": "coords", "name": {"en": "Coordinates", "ko": "좌표"}, "default": true},
+    {"type": "slider", "id": "decimals", "name": {"en": "Coordinates: decimals", "ko": "좌표 소수점"}, "min": 0, "max": 3, "default": 2},
+    {"type": "toggle", "id": "facing", "name": {"en": "Facing", "ko": "바라보는 방향"}, "default": false},
+    {"type": "choice", "id": "corner", "name": {"en": "Corner", "ko": "놓을 구석"}, "options": [{"en": "Top left", "ko": "왼쪽 위"}, {"en": "Top right", "ko": "오른쪽 위"}, {"en": "Bottom left", "ko": "왼쪽 아래"}, {"en": "Bottom right", "ko": "오른쪽 아래"}], "default": 1},
+    {"type": "slider", "id": "margin_x", "name": {"en": "Distance from the side", "ko": "옆에서 떨어진 거리"}, "min": 0, "max": 200, "default": 2},
+    {"type": "slider", "id": "margin_y", "name": {"en": "Distance from the top or bottom", "ko": "위아래에서 떨어진 거리"}, "min": 0, "max": 200, "default": 2},
+    {"type": "choice", "id": "color", "name": {"en": "Text color", "ko": "글자색"}, "options": [{"en": "White", "ko": "하양"}, {"en": "Gray", "ko": "회색"}, {"en": "Yellow", "ko": "노랑"}, {"en": "Green", "ko": "초록"}, {"en": "Aqua", "ko": "하늘"}], "default": 1},
+    {"type": "toggle", "id": "shadow", "name": {"en": "Text shadow", "ko": "글자 그림자"}, "default": false},
+    {"type": "toggle", "id": "in_f3", "name": {"en": "Also while F3 is open", "ko": "F3이 열려 있을 때도 보이기"}, "default": false}
+  ]
+}

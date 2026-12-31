@@ -1,0 +1,20 @@
+{
+  "api": 1,
+  "id": "chat_time",
+  "name": {
+    "en": "Chat Time",
+    "ko": "채팅 시간"
+  },
+  "description": {
+    "en": "Point at a line of chat to see when it arrived, or write the time in front of every line.",
+    "ko": "채팅 줄에 마우스를 올리면 언제 온 말인지 보여 줍니다. 모든 줄 앞에 적을 수도 있습니다."
+  },
+  "version": "1.0",
+  "author": "dorondo0000",
+  "settings": [
+    {"type": "toggle", "id": "hover", "name": {"en": "Time of the line under the mouse", "ko": "마우스를 올린 줄의 시각"}, "default": true},
+    {"type": "toggle", "id": "always", "name": {"en": "Time in front of every line", "ko": "모든 줄 앞에 시각 적기"}, "default": false, "help": {"en": "For lines that arrive from now on.", "ko": "지금부터 오는 줄에 적습니다."}},
+    {"type": "choice", "id": "clock", "name": {"en": "Clock", "ko": "시간 표시"}, "options": [{"en": "24 hours", "ko": "24시간"}, {"en": "12 hours", "ko": "12시간"}], "default": 1},
+    {"type": "toggle", "id": "seconds", "name": {"en": "Seconds", "ko": "초"}, "default": false}
+  ]
+}

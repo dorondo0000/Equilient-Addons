@@ -1,0 +1,14 @@
+{
+  "api": 1,
+  "id": "exact_crosshair",
+  "name": {
+    "en": "Exact Crosshair",
+    "ko": "조준점 정확히 가운데"
+  },
+  "description": {
+    "en": "Puts the crosshair in the exact middle of the window. The game's own is off by up to half a GUI pixel.",
+    "ko": "조준점을 창의 정확한 가운데에 놓습니다. 원래 조준점은 GUI 반 픽셀까지 비껴 있습니다."
+  },
+  "version": "1.0",
+  "author": "dorondo0000"
+}

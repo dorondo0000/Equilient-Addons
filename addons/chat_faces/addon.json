@@ -1,0 +1,18 @@
+{
+  "api": 1,
+  "id": "chat_faces",
+  "name": {
+    "en": "Chat Faces",
+    "ko": "채팅 얼굴"
+  },
+  "description": {
+    "en": "The face of the player in front of the name in chat.",
+    "ko": "채팅에서 이름 앞에 그 플레이어의 얼굴을 보여 줍니다."
+  },
+  "version": "1.0",
+  "author": "dorondo0000",
+  "settings": [
+    {"type": "choice", "id": "where", "name": {"en": "Where", "ko": "얼굴 자리"}, "options": [{"en": "Before the name", "ko": "이름 바로 앞"}, {"en": "Start of the line", "ko": "줄 맨 앞"}], "default": 1, "help": {"en": "At the start of the line, hovering and clicking the message works exactly as without this add-on. Before the name, a few rare click actions of servers get lost.", "ko": "줄 맨 앞에 두면 말에 마우스를 올리거나 클릭하는 기능이 모두 원래대로입니다. 이름 앞에 두면 서버가 쓰는 드문 클릭 기능 몇 가지가 빠집니다."}},
+    {"type": "toggle", "id": "server", "name": {"en": "Also in messages from the server", "ko": "서버가 보낸 말에도"}, "default": true, "help": {"en": "Joining, deaths, and chat that a plugin sends.", "ko": "접속, 사망, 플러그인이 대신 보내는 채팅입니다."}}
+  ]
+}
