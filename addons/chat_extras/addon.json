@@ -1,0 +1,29 @@
+{
+  "api": 1,
+  "id": "chat_extras",
+  "name": {
+    "en": "Chat Extras",
+    "ko": "채팅 꾸미기"
+  },
+  "description": {
+    "en": "Faces before names, the time of a line, a menu on right click, and repeated lines joined into one.",
+    "ko": "이름 앞의 얼굴, 말이 온 시각, 우클릭 메뉴, 되풀이된 말 묶기를 채팅에 더합니다."
+  },
+  "version": "1.0",
+  "author": "dorondo0000",
+  "settings": [
+    {"type": "header", "name": {"en": "Faces", "ko": "얼굴"}},
+    {"type": "toggle", "id": "faces", "name": {"en": "Faces before names", "ko": "이름 앞에 얼굴"}, "default": true, "help": {"en": "Click a face to write to that player.", "ko": "얼굴을 클릭하면 그 사람에게 귓말을 적습니다."}},
+    {"type": "choice", "id": "face_place", "name": {"en": "Where", "ko": "얼굴 자리"}, "options": [{"en": "Before the name", "ko": "이름 바로 앞"}, {"en": "Start of the line", "ko": "줄 맨 앞"}], "default": 1, "help": {"en": "At the start of the line, hovering and clicking the message works exactly as without this add-on. Before the name, a few rare click actions of servers get lost.", "ko": "줄 맨 앞에 두면 말에 마우스를 올리거나 클릭하는 기능이 모두 원래대로입니다. 이름 앞에 두면 서버가 쓰는 드문 클릭 기능 몇 가지가 빠집니다."}},
+    {"type": "toggle", "id": "face_server", "name": {"en": "Also in messages from the server", "ko": "서버가 보낸 말에도"}, "default": true, "help": {"en": "Joining, deaths, and chat that a plugin sends.", "ko": "접속, 사망, 플러그인이 대신 보내는 채팅입니다."}},
+    {"type": "header", "name": {"en": "Time", "ko": "시각"}},
+    {"type": "toggle", "id": "hover_time", "name": {"en": "Time of the line under the mouse", "ko": "마우스를 올린 줄의 시각"}, "default": true},
+    {"type": "toggle", "id": "always_time", "name": {"en": "Time in front of every line", "ko": "모든 줄 앞에 시각 적기"}, "default": false, "help": {"en": "For lines that arrive from now on.", "ko": "지금부터 오는 줄에 적습니다."}},
+    {"type": "choice", "id": "clock", "name": {"en": "Clock", "ko": "시간 표시"}, "options": [{"en": "24 hours", "ko": "24시간"}, {"en": "12 hours", "ko": "12시간"}], "default": 1},
+    {"type": "toggle", "id": "seconds", "name": {"en": "Seconds", "ko": "초"}, "default": false},
+    {"type": "header", "name": {"en": "Lines", "ko": "채팅 줄"}},
+    {"type": "toggle", "id": "menu", "name": {"en": "Menu on right click", "ko": "우클릭 메뉴"}, "default": true, "help": {"en": "Copy the text, time, links or sender of a line, or delete it from your screen.", "ko": "글, 시각, 링크, 보낸 사람을 복사하거나 내 화면에서 그 줄을 지웁니다."}},
+    {"type": "toggle", "id": "ask_delete", "name": {"en": "Ask before deleting", "ko": "지우기 전에 묻기"}, "default": true},
+    {"type": "toggle", "id": "stack", "name": {"en": "Join repeated lines", "ko": "되풀이된 말 묶기"}, "default": true, "help": {"en": "The same line twice in a row becomes one with a counter.", "ko": "같은 말이 이어서 오면 한 줄로 묶고 횟수를 적습니다."}}
+  ]
+}
