@@ -7,6 +7,7 @@ Add-ons for [Equilient](https://github.com/eiqq/Equilient). Take only what you n
 | Add-on | In short | Download |
 | --- | --- | --- |
 | [Chat Extras](#chat_extras) | Faces, times, a menu on right click, repeated lines joined | [chat_extras.eqa](https://github.com/dorondo0000/Equilient-Addons/releases/latest/download/chat_extras.eqa) |
+| [Chat Kick Guard](#chat_guard) | Type fast without being kicked for spamming | [chat_guard.eqa](https://github.com/dorondo0000/Equilient-Addons/releases/latest/download/chat_guard.eqa) |
 | [Key Search](#key_search) | Search, filters and a keyboard in Controls | [key_search.eqa](https://github.com/dorondo0000/Equilient-Addons/releases/latest/download/key_search.eqa) |
 | [FPS and Coordinates](#fps_coords) | Frame rate, lows, position and facing in a corner | [fps_coords.eqa](https://github.com/dorondo0000/Equilient-Addons/releases/latest/download/fps_coords.eqa) |
 | [Night Vision](#night_vision) | See in the dark with `H` | [night_vision.eqa](https://github.com/dorondo0000/Equilient-Addons/releases/latest/download/night_vision.eqa) |
@@ -54,6 +55,27 @@ Each part can be switched off in the settings.
 - Lines that arrived while you looked at another session have no face. F3+T and changing the language forget the times of earlier lines.
 
 [Download chat_extras.eqa](https://github.com/dorondo0000/Equilient-Addons/releases/latest/download/chat_extras.eqa)
+
+---
+
+<a id="chat_guard"></a>
+
+## Chat Kick Guard
+
+A server kicks you for sending ten messages in a row. This add-on keeps count like the server does, holds only the messages that would get you kicked and sends them one each second.
+
+- **What is left:** with three or fewer to go, the right end of the chat box says how many more you can send. When messages are waiting, it says how many.
+- **When you are too fast:** send a moment later, do not send, or only warn.
+- **Commands:** counted apart from messages, as on the server.
+
+![Three messages waiting for their turn](pictures/en/chat_guard.png)
+
+**Good to know**
+
+- It follows the normal limit of Minecraft servers. If a plugin is stricter, lower the number of messages in a row in the settings.
+- Messages that are still waiting when you leave the server are not sent.
+
+[Download chat_guard.eqa](https://github.com/dorondo0000/Equilient-Addons/releases/latest/download/chat_guard.eqa)
 
 ---
 

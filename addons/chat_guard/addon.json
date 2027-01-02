@@ -1,0 +1,19 @@
+{
+  "api": 1,
+  "id": "chat_guard",
+  "name": {
+    "en": "Chat Kick Guard",
+    "ko": "채팅 킥 방지"
+  },
+  "description": {
+    "en": "Keeps count like the server does and holds your next message before it would disconnect you for spamming.",
+    "ko": "서버와 똑같이 세다가, 도배로 쫓겨날 채팅은 잠깐 붙들었다가 보냅니다."
+  },
+  "version": "1.0",
+  "author": "dorondo0000",
+  "settings": [
+    {"type": "toggle", "id": "on", "name": {"en": "Chat Kick Guard", "ko": "채팅 킥 방지"}, "default": true, "help": {"en": "A server disconnects you at ten messages in a row. After that you have room for one more each second.", "ko": "서버는 연달아 10번째 채팅에서 쫓아냅니다. 그 뒤로는 1초에 하나씩 자리가 납니다."}},
+    {"type": "choice", "id": "way", "name": {"en": "When you are too fast", "ko": "너무 빠르면"}, "options": [{"en": "Send a moment later", "ko": "잠깐 뒤에 보내기"}, {"en": "Do not send", "ko": "보내지 않기"}, {"en": "Only warn", "ko": "경고만"}], "default": 1, "help": {"en": "A message that was not sent comes back with the up key.", "ko": "보내지 않은 글은 채팅창에서 위쪽 화살표로 다시 꺼낼 수 있습니다."}},
+    {"type": "slider", "id": "most", "name": {"en": "Messages in a row", "ko": "연달아 보낼 수 있는 수"}, "min": 2, "max": 30, "step": 1, "default": 9, "help": {"en": "9 fits the usual server. Lower it for a server that is stricter.", "ko": "보통 서버는 9가 맞습니다. 더 엄한 서버라면 낮추세요."}}
+  ]
+}

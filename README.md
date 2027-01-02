@@ -7,6 +7,7 @@
 | 애드온 | 한 줄 요약 | 받기 |
 | --- | --- | --- |
 | [채팅 꾸미기](#chat_extras) | 얼굴, 시각, 우클릭 메뉴, 되풀이된 말 묶기 | [chat_extras.eqa](https://github.com/dorondo0000/Equilient-Addons/releases/latest/download/chat_extras.eqa) |
+| [채팅 킥 방지](#chat_guard) | 빨리 쳐도 도배로 쫓겨나지 않게 | [chat_guard.eqa](https://github.com/dorondo0000/Equilient-Addons/releases/latest/download/chat_guard.eqa) |
 | [키 검색](#key_search) | 키 설정 화면에서 검색, 거르기, 키보드 그림 | [key_search.eqa](https://github.com/dorondo0000/Equilient-Addons/releases/latest/download/key_search.eqa) |
 | [FPS와 좌표](#fps_coords) | 구석에 FPS, 하위 1%, 좌표, 방향 | [fps_coords.eqa](https://github.com/dorondo0000/Equilient-Addons/releases/latest/download/fps_coords.eqa) |
 | [야간 투시](#night_vision) | `H`로 어두운 곳을 밝게 | [night_vision.eqa](https://github.com/dorondo0000/Equilient-Addons/releases/latest/download/night_vision.eqa) |
@@ -54,6 +55,27 @@
 - 다른 세션을 보는 동안 온 말에는 얼굴이 없습니다. F3+T를 누르거나 언어를 바꾸면 그 전에 온 말의 시각은 잊습니다.
 
 [받기: chat_extras.eqa](https://github.com/dorondo0000/Equilient-Addons/releases/latest/download/chat_extras.eqa)
+
+---
+
+<a id="chat_guard"></a>
+
+## 채팅 킥 방지
+
+서버는 채팅을 연달아 10개 보내면 쫓아냅니다. 이 애드온은 서버와 똑같이 세다가, 쫓겨날 채팅만 잠깐 붙들었다가 1초에 하나씩 보냅니다.
+
+- **남은 수:** 3개 아래로 남으면 채팅창 오른쪽에 몇 개를 더 보낼 수 있는지 나옵니다. 기다리는 채팅이 있으면 그 수가 나옵니다.
+- **너무 빠르면:** 잠깐 뒤에 보내기, 보내지 않기, 경고만 가운데서 고릅니다.
+- **명령어:** 서버처럼 채팅과 따로 셉니다.
+
+![채팅 3개가 차례를 기다리는 중](pictures/ko/chat_guard.png)
+
+**알아 둘 것**
+
+- 마인크래프트 서버의 기본 기준에 맞췄습니다. 플러그인으로 더 엄하게 막는 서버라면 설정에서 연달아 보낼 수 있는 수를 낮춰 주세요.
+- 서버를 나가면 기다리던 채팅은 보내지 않습니다.
+
+[받기: chat_guard.eqa](https://github.com/dorondo0000/Equilient-Addons/releases/latest/download/chat_guard.eqa)
 
 ---
 
